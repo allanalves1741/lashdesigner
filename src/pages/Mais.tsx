@@ -11,6 +11,7 @@ import {
   RefreshCw,
   Share2,
   Smartphone,
+  Sparkles,
   Store,
   Target,
   Trash2,
@@ -407,6 +408,20 @@ export default function MaisPage() {
           Ações definitivas. Faça backup antes.
         </p>
         <div className="mt-3 flex flex-wrap gap-2">
+          <button
+            onClick={() => {
+              if (
+                confirm(
+                  'Começar do zero com o catálogo de serviços atualizado?\n\nIsso apaga clientes, agendamentos e lançamentos financeiros (inclusive os de exemplo) e recarrega a lista de serviços com os preços atuais. Seu perfil, horários e mensagens são mantidos.',
+                )
+              ) {
+                resetData('catalog')
+              }
+            }}
+            className="btn-outline text-[12px]"
+          >
+            <Sparkles size={14} /> Começar do zero
+          </button>
           <button
             onClick={() => {
               if (confirm('Recarregar os dados de exemplo? Isso substitui tudo que está salvo.')) {

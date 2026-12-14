@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react'
 import type { ReactNode } from 'react'
 import type { AppData, Appointment, Client, Service, Settings, Transaction } from './types'
-import { emptyData, seedData } from './data/seed'
+import { emptyData, seedData, seedServices } from './data/seed'
 import { uid } from './lib/utils'
 
 const STORAGE_KEY = 'lashstudio.data.v1'
@@ -55,7 +55,7 @@ interface AppContextValue {
   updateTransaction: (id: string, patch: Partial<Transaction>) => void
   deleteTransaction: (id: string) => void
   updateSettings: (patch: Partial<Settings>) => void
-  resetData: (mode: 'demo' | 'empty') => void
+  resetData: (mode: 'demo' | 'empty' | 'catalog') => void
   importData: (raw: string) => boolean
   exportData: () => string
 }
@@ -158,8 +158,23 @@ export function AppProvider({ children }: { children: ReactNode }) {
     setData((d) => ({ ...d, settings: { ...d.settings, ...patch } }))
   }, [])
 
-  const resetData = useCallback((mode: 'demo' | 'empty') => {
-    setData(mode === 'demo' ? seedData() : emptyData())
+  const resetData = useCallback((mode: 'demo' | 'empty' | 'catalog') => {
+    if (mode === 'demo') {
+      setData(seedData())
+      return
+    }
+    if (mode === 'empty') {
+      setData(emptyData())
+      return
+    }
+    // 'catalog': mantém perfil/horários, recarrega o catálogo de serviços e limpa a movimentação
+    setData((d) => ({
+      ...d,
+      services: seedServices(),
+      clients: [],
+      appointments: [],
+      transactions: [],
+    }))
   }, [])
 
   const importData = useCallback((raw: string) => {

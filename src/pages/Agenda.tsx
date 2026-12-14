@@ -179,7 +179,9 @@ function ReceiptModal({
         <div className="flex items-center justify-between border-b border-dashed border-ink/15 pb-3">
           <div>
             <div className="font-display text-lg text-ink">{settings.businessName}</div>
-            <div className="text-[11px] text-ink/50">{settings.instagram}</div>
+            {settings.instagram && (
+              <div className="text-[11px] text-ink/50">{settings.instagram}</div>
+            )}
           </div>
           <div className="text-right text-[11px] text-ink/50">
             <div>Recibo nº {number}</div>
@@ -214,10 +216,18 @@ function ReceiptModal({
         </div>
         <p className="pt-4 text-center text-[11px] leading-relaxed text-ink/45">
           Obrigada pela confiança! 💕
-          <br />
-          {settings.address}
-          <br />
-          {settings.phone}
+          {settings.address && (
+            <>
+              <br />
+              {settings.address}
+            </>
+          )}
+          {settings.phone && (
+            <>
+              <br />
+              {settings.phone}
+            </>
+          )}
         </p>
         <div className="mt-8 border-t border-ink/20 pt-2 text-center text-[10px] text-ink/40">
           Assinatura

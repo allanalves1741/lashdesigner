@@ -123,10 +123,32 @@ https://SEU-USUARIO.github.io/lashdesigner/#/agendar
 1. **Mais → Perfil do negócio**: nome do estúdio, seu nome, **WhatsApp** (é o número que
    recebe os pedidos da página pública) e Instagram.
 2. **Mais → Funcionamento**: horários e dias de atendimento.
-3. **Serviços**: ajuste preços, durações e categorias.
-4. **Mais → Mensagens prontas**: personalize os textos do WhatsApp.
-5. **Mais → Backup**: baixe um backup antes de trocar de celular.
-6. Os dados de exemplo podem ser limpos em **Mais → Zona de risco → Apagar tudo**.
+3. **Mais → Zona de risco → Começar do zero**: recarrega o catálogo de serviços com os
+   preços atuais e apaga clientes/agenda/financeiro de exemplo, mantendo o perfil.
+4. **Serviços**: confira preços, durações e categorias.
+5. **Mais → Mensagens prontas**: personalize os textos do WhatsApp.
+6. **Mais → Backup**: baixe um backup antes de trocar de celular.
+7. Se quiser voltar aos dados de demonstração: **Mais → Zona de risco → Dados de exemplo**.
+   Para apagar inclusive o catálogo: **Apagar tudo**.
+
+### Catálogo configurado
+
+| Serviço | Duração | Preço |
+|---|---|---|
+| Volume Brasileiro | 3 h | R$ 90 |
+| Volume Egípcio 3D | 3 h | R$ 100 |
+| Volume Egípcio 5D | 3 h | R$ 110 |
+| Volume Fox | 3 h | R$ 120 |
+| Manutenção Volume Brasileiro | 1 h 30 | R$ 70 |
+| Manutenção Volume Egípcio 3D | 1 h 30 | R$ 80 |
+| Manutenção Volume Egípcio 5D | 1 h 30 | R$ 85 |
+| Manutenção Volume Fox | 1 h 30 | R$ 85 |
+| Design de Sobrancelha Personalizado | 1 h | R$ 20 |
+| Henna de Sobrancelha | 1 h | R$ 40 |
+| Remoção de Cílios | 2 h | R$ 20 |
+
+> A duração é o que gera os horários livres da página pública. Se um atendimento demora
+> menos na prática, diminua em **Serviços** para liberar mais horários.
 
 ---
 
