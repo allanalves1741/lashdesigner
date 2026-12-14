@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream font-sans text-ink antialiased;
+    background-image:
+      radial-gradient(1200px 500px at 100% -10%, rgba(200, 87, 123, 0.07), transparent 60%),
+      radial-gradient(900px 500px at -10% 10%, rgba(200, 160, 107, 0.07), transparent 55%);
+    background-attachment: fixed;
+  }
+
+  ::selection {
+    background: #f3c8d5;
+    color: #2f1d24;
+  }
+
+  input[type='date'],
+  input[type='time'] {
+    min-height: 46px;
+  }
+
+  input,
+  select,
+  textarea,
+  button {
+    font: inherit;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-3xl border border-black/[0.04] bg-white shadow-card;
+  }
+
+  .btn {
+    @apply inline-flex select-none items-center justify-center gap-2 rounded-full font-medium transition active:scale-[0.98] disabled:pointer-events-none disabled:opacity-40;
+  }
+
+  .btn-primary {
+    @apply btn h-11 bg-rose-600 px-5 text-[13.5px] text-white shadow-[0_12px_24px_-14px_rgba(176,70,106,0.95)] hover:bg-rose-700;
+  }
+
+  .btn-ghost {
+    @apply btn h-10 bg-rose-50 px-4 text-[13px] text-rose-700 hover:bg-rose-100;
+  }
+
+  .btn-outline {
+    @apply btn h-10 border border-black/10 bg-white px-4 text-[13px] text-ink hover:bg-black/[0.02];
+  }
+
+  .input {
+    @apply w-full rounded-2xl border border-black/10 bg-white px-4 py-3 text-[15px] text-ink outline-none transition placeholder:text-ink/30 focus:border-rose-400 focus:ring-4 focus:ring-rose-100;
+  }
+
+  .label {
+    @apply mb-1.5 block text-[12.5px] font-medium text-ink/55;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-medium;
+  }
+
+  .font-display {
+    font-family: 'Fraunces', Georgia, serif;
+    font-optical-sizing: auto;
+  }
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .receipt-print,
+  .receipt-print * {
+    visibility: visible;
+  }
+
+  .receipt-print {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    padding: 24px;
+    width: 100%;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    background: #fff;
+  }
+}
