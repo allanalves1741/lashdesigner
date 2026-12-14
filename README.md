@@ -139,13 +139,13 @@ https://SEU-USUARIO.github.io/lashdesigner/#/agendar
 | Volume Egípcio 3D | 3 h | R$ 100 |
 | Volume Egípcio 5D | 3 h | R$ 110 |
 | Volume Fox | 3 h | R$ 120 |
-| Manutenção Volume Brasileiro | 1 h 30 | R$ 70 |
-| Manutenção Volume Egípcio 3D | 1 h 30 | R$ 80 |
-| Manutenção Volume Egípcio 5D | 1 h 30 | R$ 85 |
-| Manutenção Volume Fox | 1 h 30 | R$ 85 |
+| Manutenção Volume Brasileiro | 3 h | R$ 70 |
+| Manutenção Volume Egípcio 3D | 3 h | R$ 80 |
+| Manutenção Volume Egípcio 5D | 3 h | R$ 85 |
+| Manutenção Volume Fox | 3 h | R$ 85 |
 | Design de Sobrancelha Personalizado | 1 h | R$ 20 |
 | Henna de Sobrancelha | 1 h | R$ 40 |
-| Remoção de Cílios | 2 h | R$ 20 |
+| Remoção de Cílios | 1 h | R$ 20 |
 
 > A duração é o que gera os horários livres da página pública. Se um atendimento demora
 > menos na prática, diminua em **Serviços** para liberar mais horários.
