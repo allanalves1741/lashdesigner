@@ -446,7 +446,7 @@ export default function MaisPage() {
       </Card>
 
       <p className="mt-6 text-center text-[10.5px] text-ink/35">
-        Lash Studio · feito com 💕 para valorizar seu trabalho
+        {data.settings.businessName} · feito com 💕 para valorizar seu trabalho
       </p>
     </div>
   )

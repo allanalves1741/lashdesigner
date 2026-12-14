@@ -289,10 +289,10 @@ export const seedData = (): AppData => ({
   appointments,
   transactions: expenses,
   settings: {
-    businessName: 'Lash Studio by Bia',
-    proName: 'Bia',
+    businessName: 'Eduarda Benites - Lash Designer',
+    proName: 'Eduarda',
     phone: '',
-    instagram: '@lashstudiobya',
+    instagram: '@eduardabeniteslash',
     address: 'Rua das Flores, 123 — São Paulo/SP',
     workStart: '09:00',
     workEnd: '19:00',

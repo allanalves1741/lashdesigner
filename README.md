@@ -1,6 +1,6 @@
-# Lash Studio 💕
+# Eduarda Benites — Lash Designer 💕
 
-Agenda, clientes, financeiro e página de agendamento para lash designers.
+App de agenda, clientes, financeiro e página de agendamento.
 Um web app responsivo (funciona no celular como aplicativo) inspirado no melhor do
 **Booksy Biz** e do **Minha Agenda**.
 

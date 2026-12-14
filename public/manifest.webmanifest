@@ -1,7 +1,7 @@
 {
-  "name": "Lash Studio — Agenda",
-  "short_name": "Lash Studio",
-  "description": "Agenda, clientes, financeiro e agendamento online para lash designers.",
+  "name": "Eduarda Benites - Lash Designer",
+  "short_name": "Eduarda Benites",
+  "description": "Agenda, clientes, financeiro e agendamento online.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
